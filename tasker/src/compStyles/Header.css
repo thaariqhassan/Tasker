@@ -1,9 +1,12 @@
+*{
+  margin: 0;
+}
 .headerbar{
   display: flex;
   justify-content: space-between;
   align-content: center;
   padding: 15px;
-  background-color: blanchedalmond;
+  background-color: rgb(250, 231, 201);
   margin : 0
 }
 
@@ -31,7 +34,7 @@
 
 .submit{
   height: 100%;
-  background-color: rgb(175, 125, 51);
+  background-color: rgb(199, 141, 55);
   border: none;
   padding: 0px 15px;
   margin: 0;
