@@ -15,14 +15,22 @@
   height: 89vh;
   background-color: chocolate;
 }
+.user-details-container{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
 
 .navlink{
   display: flex;
   text-decoration: none;
   width: 100%;
-  gap: 10px;
+  gap: 15px;
   color: white;
+  padding : 15px 20px;
 }
 .nav-element-name{
   font-size: 20px;
+
 }
