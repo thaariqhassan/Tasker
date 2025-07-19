@@ -1,0 +1,17 @@
+
+.date-box{
+  display: inline-block;
+  border: solid;
+  border-width: 1px;
+  width :150px;
+  height: 100px;
+  max-width: 150px;
+  min-width: 100px;
+  justify-content: center;
+  
+}
+.date-box div{
+  margin-left: 60px;
+  text-align: center;
+  
+}

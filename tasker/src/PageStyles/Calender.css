@@ -1,0 +1,41 @@
+.calender-page {
+  width: 100%;
+ 
+}
+
+.month-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* For vertical alignment */
+  width: 100%;
+  padding: 10px 20px;
+  box-sizing: border-box; /* So padding doesn't exceed width */
+  background-color: #f5f5f5; /* Optional, for visibility */
+}
+
+.month-title {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.Week-details {
+  display: flex;
+  justify-content: flex-start;
+  width: 95.5%;
+  box-sizing: border-box;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  margin-top: 10px;
+  background-color: beige;
+  padding: 10px 0;
+}
+
+.Week-details div {
+  width: 150px;
+  text-align: center;
+}
+
+/*.calender-dates{
+  display: flex;
+  border: solid;
+}*/

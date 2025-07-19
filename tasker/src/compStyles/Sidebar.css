@@ -25,7 +25,7 @@
 .navlink{
   display: flex;
   text-decoration: none;
-  width: 100%;
+  width: 150px;
   gap: 15px;
   color: white;
   padding : 15px 20px;

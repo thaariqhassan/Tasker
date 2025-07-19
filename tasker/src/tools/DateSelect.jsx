@@ -12,7 +12,7 @@ function DateSelect() {
     const todaysMonth = today.getMonth();
     console.log(todaysMonth);
     const month31 = [0,2,4,6,7,9,11];
-    const week = ["Wed","Thur","Fri","Sat","Sun","Mon","Tue"];
+    const week = ["Tue","Wed","Thur","Fri","Sat","Sun","Mon"];
   
     function numberOfDays(){
       if (month31.includes(todaysMonth)){
