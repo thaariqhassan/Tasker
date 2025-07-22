@@ -1,5 +1,5 @@
 
-.date-box{
+.date-container{
   display: inline-block;
   border: solid;
   border-width: 1px;
@@ -10,7 +10,7 @@
   justify-content: center;
   
 }
-.date-box div{
+.date-container div{
   margin-left: 60px;
   text-align: center;
   

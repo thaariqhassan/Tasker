@@ -64,7 +64,7 @@ function CalenderDates() {
       {
         dateList.map((eachDate,key) =>{
           return(
-          <div key={key} className='date-box'>
+          <div key={key} className='date-container'>
             <div style={{
               padding : '5px',
               width : "20px",
