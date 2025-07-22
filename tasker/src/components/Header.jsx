@@ -2,6 +2,10 @@ import React from 'react'
 import '../compStyles/Header.css'
 
 function Header() {
+  const today = new Date();
+  const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const week = ["Tue","Wed","Thur","Fri","Sat","Sun","Mon"];
+
   return (
     <div className='headerbar'>
       <div className='appname'>Tasker</div>
@@ -10,7 +14,7 @@ function Header() {
         <button className='submit'><i className="material-icons">search</i></button>
       </div>
       <div className='date'>
-        26th June 2025
+        {today.getDate()} {months[today.getMonth()]} {today.getFullYear()} <br/> <pre>  ({week[today.getDay()]})</pre>
       </div>
     </div>
   )
